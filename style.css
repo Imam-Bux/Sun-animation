@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    overflow: hidden;
+}
+
+.background {
+    height: 100vh;
+    animation: backgroundAnimation 10s ease-in-out infinite !important;
+transition:all 0.5s ease-in-out;
+}
+
+.sun {
+    height: 150px;
+    width: 150px;
+    background: yellow;
+    box-shadow: 0 0 20px yellow;
+    position: absolute;
+    bottom: -5%;
+    left: -5%;
+    border-radius: 50%;
+    animation: sunAnimation 10s ease-in-out infinite forwards;
+transition:all 0.5s ease-in-out;
+}
+
+@keyframes sunAnimation {
+    0% {
+        bottom: -5%;
+        left: -5%;
+        background-color: rgb(255, 255, 103);
+        box-shadow: 0 0 20px rgb(255, 255, 103);
+        transition:all 0.5s ease-in-out;
+    }
+    25% {
+        bottom: 30%;
+        left: 17%;
+        background-color: rgb(255, 255, 25);
+        box-shadow: 0 0 20px rgb(255, 255, 25);
+transition:all 0.5s ease-in-out;
+    }
+    50% {
+        bottom: 70%;
+        left: 40%;
+        background-color: yellow;
+        box-shadow: 0 0 20px yellow;
+transition:all 0.5s ease-in-out;
+    }
+    75% {
+        bottom: 30%;
+        left: 65%;
+        background-color: orange;
+        box-shadow: 0 0 20px orange;
+transition:all 0.5s ease-in-out;
+    }
+    100% {
+        bottom: -50px;
+        left: 101%;
+        background-color: rgb(255, 94, 0);
+        box-shadow: 0 0 20px darkorange;
+transition:all 0.5s ease-in-out;
+    }
+}
+
+@keyframes backgroundAnimation {
+    0% {
+        background: linear-gradient(0deg, rgb(219, 237, 252) 0%, lightblue 100%);
+transition:all 0.5s ease-in-out;
+    }
+    25% {
+        background: linear-gradient(0deg, lightblue 0%, rgb(1, 177, 247) 100%);
+transition:all 0.5s ease-in-out;
+    }
+    50% {
+        background: linear-gradient(0deg, rgb(71, 135, 255) 0%, rgb(1, 177, 247) 100%);
+transition:all 0.5s ease-in-out;
+    }
+    75% {
+        background: linear-gradient(0deg, rgb(255, 94, 0) 0%, red 100%);
+transition:all 0.5s ease-in-out;
+    }
+    100% {
+        background: linear-gradient(0deg, rgb(68, 57, 57) 0%, red 100%);
+transition:all 0.5s ease-in-out;
+    }
+}
